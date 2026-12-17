@@ -1,0 +1,6 @@
+{
+  "name": "1000 GALAXY — Packaged Drinking Water",
+  "description": "Official business website for 1000 GALAXY packaged drinking water. Explore our signature blue & white and black & gold collections, quality standards, infrastructure, and business enquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
